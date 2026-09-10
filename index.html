@@ -1,0 +1,2369 @@
+<!doctype html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Wadiy e Sheeren</title>
+    <meta
+      name="description"
+      content="Wadiy e Sheeren — purveyors of fine traditional confectionery since 1985. Artisanal mithai, oven-fresh bakery and premium savouries, handcrafted with heritage."
+    />
+    <!-- Material Symbols Outlined -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=EB+Garamond:wght@400;500&amp;family=Libre+Caslon+Text:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#4d4636",
+              "secondary-container": "#fdcdbd",
+              "on-tertiary-fixed-variant": "#60400f",
+              "secondary-fixed-dim": "#ebbcad",
+              "surface-dim": "#e9d8ba",
+              "on-secondary-container": "#795549",
+              secondary: "#7a564a",
+              "on-secondary": "#ffffff",
+              background: "#fff8f2",
+              "on-primary-fixed": "#201b0e",
+              "on-surface": "#231a08",
+              "surface-variant": "#f2e0c2",
+              "surface-bright": "#fff8f2",
+              "on-error": "#ffffff",
+              outline: "#7c766d",
+              "primary-fixed": "#ece1cc",
+              "surface-container-high": "#f8e6c8",
+              "primary-container": "#f4e9d3",
+              primary: "#655e4d",
+              "surface-container-highest": "#f2e0c2",
+              "inverse-primary": "#d0c6b1",
+              surface: "#fff8f2",
+              "on-tertiary": "#ffffff",
+              error: "#ba1a1a",
+              "outline-variant": "#cdc6ba",
+              "surface-container-low": "#fff2de",
+              "on-secondary-fixed-variant": "#603f34",
+              "tertiary-container": "#ffe6cb",
+              "error-container": "#ffdad6",
+              "on-surface-variant": "#4a463e",
+              "on-secondary-fixed": "#2e150c",
+              "on-tertiary-container": "#87622f",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#d0c6b1",
+              "inverse-on-surface": "#ffefd3",
+              "surface-tint": "#655e4d",
+              "tertiary-fixed": "#ffddb5",
+              tertiary: "#7b5725",
+              "on-error-container": "#93000a",
+              "on-primary-container": "#706857",
+              "inverse-surface": "#392f1b",
+              "secondary-fixed": "#ffdbcf",
+              "on-tertiary-fixed": "#2a1800",
+              "on-background": "#231a08",
+              "surface-container": "#fdeccd",
+              "tertiary-fixed-dim": "#eebe82",
+              "on-primary": "#ffffff",
+              "luxury-gold": "#D2A56B",
+              "deep-brown": "#2D140B",
+            },
+            borderRadius: {
+              DEFAULT: "0px",
+              lg: "0px",
+              xl: "0px",
+              full: "9999px",
+            },
+            spacing: {
+              "margin-desktop": "64px",
+              gutter: "24px",
+              "section-gap": "120px",
+              "container-max": "1280px",
+              "margin-mobile": "20px",
+              unit: "8px",
+            },
+            fontFamily: {
+              "display-lg-mobile": ["Playfair Display"],
+              "body-md": ["EB Garamond"],
+              "body-lg": ["EB Garamond"],
+              "headline-md": ["Playfair Display"],
+              "display-lg": ["Playfair Display"],
+              "headline-sm": ["Playfair Display"],
+              "nav-item": ["Libre Caslon Text"],
+              "label-uppercase": ["Libre Caslon Text"],
+            },
+            fontSize: {
+              "display-lg-mobile": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "body-lg": ["20px", { lineHeight: "30px", fontWeight: "400" }],
+              "headline-md": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "600" },
+              ],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "72px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-sm": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "nav-item": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "400",
+                },
+              ],
+              "label-uppercase": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.15em",
+                  fontWeight: "700",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      /* Filled variant for icons that should be solid (e.g. rating stars) */
+      .material-symbols-outlined.fill {
+        font-variation-settings:
+          "FILL" 1,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .luxury-divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin: 2rem 0;
+      }
+      .luxury-divider::before,
+      .luxury-divider::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: rgba(165, 109, 57, 0.3);
+      }
+      .luxury-divider span {
+        padding: 0 1.5rem;
+        color: #a56d39;
+        font-size: 1.5rem;
+      }
+      .card-frame {
+        border: 1px solid rgba(210, 165, 107, 0.2);
+        transition: border-color 0.4s ease;
+      }
+      .card-frame:hover {
+        border-color: rgba(210, 165, 107, 0.8);
+      }
+      body {
+        background-color: #fff8f2;
+        color: #231a08;
+        -webkit-font-smoothing: antialiased;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #fff8f2;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #d2a56b;
+      }
+
+      /* --- Utilities used across the page --- */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .snap-x-rail {
+        scroll-snap-type: x mandatory;
+      }
+      .snap-x-rail > * {
+        scroll-snap-align: start;
+      }
+
+      /* --- Scroll reveal (progressive enhancement) --- */
+      .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        will-change: opacity, transform;
+      }
+      .reveal.is-visible {
+        opacity: 1;
+        transform: none;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .reveal {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      /* --- Mobile menu --- */
+      html {
+        scroll-behavior: smooth;
+      }
+      body.menu-open {
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body class="font-body-md overflow-x-hidden">
+    <!--
+      =====================================================================
+      TopNavBar — PRESERVED 100% (visual appearance & layout unchanged).
+      Only code-quality/accessibility hooks were added: an id + ARIA
+      attributes on the hamburger button so it can drive the mobile menu.
+      =====================================================================
+    -->
+    <nav
+      id="site-nav"
+      class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 flex flex-col items-center justify-center px-margin-mobile md:px-margin-desktop transition-all duration-300 py-6"
+    >
+      <div
+        class="max-w-container-max w-full flex flex-col items-center space-y-4"
+      >
+        <h1
+          class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight cursor-pointer"
+        >
+          Wadiy e Sheeren
+        </h1>
+        <div
+          class="w-full flex items-center justify-between md:justify-center relative"
+        >
+          <div class="flex md:hidden items-center">
+            <button
+              id="menu-toggle"
+              type="button"
+              class="text-[#655e4d] p-1 focus-visible:outline-hidden cursor-pointer"
+              aria-label="Toggle Navigation Menu"
+              aria-controls="mobile-menu"
+              aria-expanded="false"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-menu"
+                aria-hidden="true"
+              >
+                <path d="M4 5h16"></path>
+                <path d="M4 12h16"></path>
+                <path d="M4 19h16"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="hidden md:flex space-x-8 items-center">
+            <a
+              class="font-nav-item text-nav-item text-primary font-bold border-b border-primary cursor-pointer transition-all duration-200 active:scale-95"
+              href="index.html"
+              >Home</a
+            >
+
+            <a
+              class="font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:scale-95"
+              href="Mithai-Collection.html"
+              >Mithai</a
+            >
+            <a
+              class="font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:scale-95"
+              href="Bakery-Collection.html"
+              >Bakery</a
+            >
+            <a
+              class="font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:scale-95"
+              href="Savouries-Collection.html"
+              >Savouries</a
+            >
+            <a
+              class="font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:scale-95"
+              href="Custom-Order-Page.html"
+              >Custom Order</a
+            >
+            <a
+              class="font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:scale-95"
+              href="About.html"
+              >About</a
+            >
+            <a
+              class="font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer active:scale-95"
+              href="Contact.html"
+              >Contact</a
+            >
+          </div>
+
+          <div class="flex items-center md:absolute md:right-0">
+            <button
+              type="button"
+              class="text-primary hover:scale-110 transition-transform"
+              aria-label="View cart"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-shopping-cart"
+                aria-hidden="true"
+              >
+                <circle cx="8" cy="21" r="1"></circle>
+                <circle cx="19" cy="21" r="1"></circle>
+                <path
+                  d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+                ></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!--
+      =====================================================================
+      Mobile Navigation Drawer — new, fully functional & accessible.
+      Consistent with the existing nav: cream surface, serif nav items,
+      gold hairlines, sharp corners. Hidden on md+ where the desktop nav
+      is used. Does not affect desktop layout in any way.
+      =====================================================================
+    -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] hidden md:hidden">
+      <div
+        id="mobile-menu-backdrop"
+        class="absolute inset-0 bg-deep-brown/50 backdrop-blur-sm opacity-0 transition-opacity duration-300"
+      ></div>
+      <aside
+        id="mobile-menu-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Main navigation"
+        class="absolute top-0 right-0 h-full w-[86%] max-w-sm bg-surface border-l border-outline-variant/30 flex flex-col translate-x-full transition-transform duration-300 ease-out shadow-2xl"
+      >
+        <div
+          class="flex items-center justify-between px-margin-mobile py-6 border-b border-outline-variant/30"
+        >
+          <span class="font-display-lg text-headline-sm text-primary"
+            >Wadiy e Sheeren</span
+          >
+          <button
+            id="menu-close"
+            type="button"
+            class="text-primary p-1 hover:text-luxury-gold transition-colors focus-visible:outline-hidden cursor-pointer"
+            aria-label="Close navigation menu"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="26"
+              height="26"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-x"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <nav
+          class="flex-1 overflow-y-auto px-margin-mobile py-4 flex flex-col"
+          aria-label="Mobile"
+        >
+          <a
+            href="index.html"
+            class="mobile-link font-nav-item text-nav-item text-primary font-bold flex items-center justify-between py-4 border-b border-outline-variant/20"
+          >
+            Home
+            <span class="material-symbols-outlined text-luxury-gold text-[18px]"
+              >chevron_right</span
+            >
+          </a>
+          <a
+            href="Mithai-Collection.html"
+            class="mobile-link font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between py-4 border-b border-outline-variant/20"
+          >
+            Mithai
+            <span
+              class="material-symbols-outlined text-luxury-gold/60 text-[18px]"
+              >chevron_right</span
+            >
+          </a>
+          <a
+            href="Bakery-Collection.html"
+            class="mobile-link font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between py-4 border-b border-outline-variant/20"
+          >
+            Bakery
+            <span
+              class="material-symbols-outlined text-luxury-gold/60 text-[18px]"
+              >chevron_right</span
+            >
+          </a>
+          <a
+            href="Savouries-Collection.html"
+            class="mobile-link font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between py-4 border-b border-outline-variant/20"
+          >
+            Savouries
+            <span
+              class="material-symbols-outlined text-luxury-gold/60 text-[18px]"
+              >chevron_right</span
+            >
+          </a>
+          <a
+            href="Custom-Order-Page.html"
+            class="mobile-link font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between py-4 border-b border-outline-variant/20"
+          >
+            Custom Order
+            <span
+              class="material-symbols-outlined text-luxury-gold/60 text-[18px]"
+              >chevron_right</span
+            >
+          </a>
+          <a
+            href="About.html"
+            class="mobile-link font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between py-4 border-b border-outline-variant/20"
+          >
+            About
+            <span
+              class="material-symbols-outlined text-luxury-gold/60 text-[18px]"
+              >chevron_right</span
+            >
+          </a>
+          <a
+            href="Contact.html"
+            class="mobile-link font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors flex items-center justify-between py-4 border-b border-outline-variant/20"
+          >
+            Contact
+            <span
+              class="material-symbols-outlined text-luxury-gold/60 text-[18px]"
+              >chevron_right</span
+            >
+          </a>
+        </nav>
+
+        <div
+          class="px-margin-mobile py-6 border-t border-outline-variant/30 space-y-4"
+        >
+          <button
+            id="mobile-shop-collections"
+            type="button"
+            class="w-full py-4 bg-deep-brown text-surface font-label-uppercase text-label-uppercase tracking-widest hover:bg-primary transition-colors flex items-center justify-center gap-2"
+          >
+            <span class="material-symbols-outlined text-[18px]"
+              >shopping_bag</span
+            >
+            Shop Collections
+          </button>
+          <div class="flex items-center justify-center gap-6 pt-1">
+            <a
+              href="#"
+              aria-label="Instagram"
+              class="text-on-surface-variant hover:text-luxury-gold transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path
+                  d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                ></path>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+              </svg>
+            </a>
+            <a
+              href="#"
+              aria-label="Facebook"
+              class="text-on-surface-variant hover:text-luxury-gold transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                ></path>
+              </svg>
+            </a>
+            <a
+              href="#"
+              aria-label="WhatsApp"
+              class="text-on-surface-variant hover:text-luxury-gold transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <span id="top" aria-hidden="true"></span>
+
+    <!--
+      =====================================================================
+      MAIN — redesigned. Responsive top offset clears the fixed nav.
+      =====================================================================
+    -->
+    <main class="mt-40 md:mt-48">
+      <!-- ================= Hero ================= -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop mb-section-gap"
+        aria-labelledby="hero-heading"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div
+            class="relative w-full min-h-[540px] md:min-h-[660px] flex items-center overflow-hidden"
+          >
+            <img
+              class="absolute inset-0 w-full h-full object-cover"
+              alt="Assorted premium South Asian sweets arranged on an ornate gold platter, lit in warm golden light against a soft heritage courtyard."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2krtqn6EWbS7cqftp4kvPUPCDVuxArN4FYHW28Sp7qVYfmwM6nfCVNykzqtUquTeakMFMZ6BdwaiXCzzsggzv7VzLTL7pvHK0zWgNxLdqV_aErT3TDsPoGwGramtDJlIFDn3AAS0XL0uIdkYbgc8tisW9_XCiN4TeojQPBIGz2YAv2qDtN58t75hQ7hBNC9heR3BdlJI_8QasytGAw7M_pPxX38JMV7ZHaqk5khgnbQU36UYGdU0m"
+            />
+            <!-- Legibility gradient -->
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-deep-brown/70 via-deep-brown/45 to-deep-brown/10"
+            ></div>
+            <div class="absolute inset-0 md:hidden bg-deep-brown/35"></div>
+
+            <!-- Content card -->
+            <div
+              class="relative w-full flex justify-center md:justify-start p-5 sm:p-8 md:p-12"
+            >
+              <div
+                class="reveal bg-surface/92 backdrop-blur-sm p-8 sm:p-10 md:p-12 w-full max-w-xl border border-luxury-gold/30"
+              >
+                <p
+                  class="font-label-uppercase text-label-uppercase text-luxury-gold mb-4 flex items-center gap-3"
+                >
+                  Est. 1985 · Timeless Indulgence
+                </p>
+                <h2
+                  id="hero-heading"
+                  class="font-display-lg text-display-lg-mobile md:text-display-lg text-luxury-gold leading-tight mb-5"
+                >
+                  Crafted with Heritage. Gifted with Love.
+                </h2>
+                <p class="font-body-lg text-luxury-gold mb-8 max-w-md">
+                  Discover our collection of artisanal mithai and handcrafted
+                  bakery delights, made with recipes passed down through
+                  generations.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch gap-4">
+                  <button
+                    id="hero-explore-collections"
+                    class="px-10 py-4 bg-deep-brown text-surface font-label-uppercase text-label-uppercase tracking-widest hover:bg-primary transition-colors w-full sm:w-auto"
+                  >
+                    Explore Our Collections
+                  </button>
+                  <button
+                    id="hero-order-custom"
+                    class="px-10 py-4 border border-luxury-gold text-luxury-gold font-label-uppercase text-label-uppercase tracking-widest hover:bg-luxury-gold/10 transition-colors w-full sm:w-auto"
+                  >
+                    Order Custom
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Trust / Feature Strip ================= -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop mb-section-gap"
+        aria-label="Why Wadiy e Sheeren"
+      >
+        <div
+          class="max-w-container-max mx-auto grid grid-cols-2 lg:grid-cols-4 gap-px bg-luxury-gold/20 border border-luxury-gold/20 reveal"
+        >
+          <div
+            class="bg-surface flex flex-col items-center text-center gap-3 py-10 px-4"
+          >
+            <span class="material-symbols-outlined text-luxury-gold text-4xl"
+              >handshake</span
+            >
+            <h3 class="font-headline-sm text-headline-sm text-deep-brown">
+              Handcrafted Daily
+            </h3>
+            <p
+              class="font-body-md text-on-surface-variant text-sm max-w-[22ch]"
+            >
+              Freshly prepared each morning by master confectioners.
+            </p>
+          </div>
+          <div
+            class="bg-surface flex flex-col items-center text-center gap-3 py-10 px-4"
+          >
+            <span class="material-symbols-outlined text-luxury-gold text-4xl"
+              >auto_stories</span
+            >
+            <h3 class="font-headline-sm text-headline-sm text-deep-brown">
+              Heritage Recipes
+            </h3>
+            <p
+              class="font-body-md text-on-surface-variant text-sm max-w-[22ch]"
+            >
+              Time-honoured methods perfected over four decades.
+            </p>
+          </div>
+          <div
+            class="bg-surface flex flex-col items-center text-center gap-3 py-10 px-4"
+          >
+            <span class="material-symbols-outlined text-luxury-gold text-4xl"
+              >spa</span
+            >
+            <h3 class="font-headline-sm text-headline-sm text-deep-brown">
+              Premium Ingredients
+            </h3>
+            <p
+              class="font-body-md text-on-surface-variant text-sm max-w-[22ch]"
+            >
+              Pure ghee, Kashmiri saffron and finest nuts, always.
+            </p>
+          </div>
+          <div
+            class="bg-surface flex flex-col items-center text-center gap-3 py-10 px-4"
+          >
+            <span class="material-symbols-outlined text-luxury-gold text-4xl"
+              >local_shipping</span
+            >
+            <h3 class="font-headline-sm text-headline-sm text-deep-brown">
+              Nationwide Delivery
+            </h3>
+            <p
+              class="font-body-md text-on-surface-variant text-sm max-w-[22ch]"
+            >
+              Elegantly packaged and delivered across the country.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Collection Showcase ================= -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop mb-section-gap"
+        aria-labelledby="collections-heading"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div class="text-center mb-4">
+            <p
+              class="font-label-uppercase text-label-uppercase text-luxury-gold mb-3"
+            >
+              Explore the House of Wadiy e Sheeren
+            </p>
+            <h2
+              id="collections-heading"
+              class="font-headline-md text-headline-md text-deep-brown"
+            >
+              Our Signature Collections
+            </h2>
+          </div>
+          <div class="luxury-divider" aria-hidden="true">
+            <span class="material-symbols-outlined">flare</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-8">
+            <!-- Mithai Card -->
+            <a
+              href="Mithai-Collection.html"
+              class="group cursor-pointer block reveal"
+            >
+              <div class="relative overflow-hidden aspect-[4/5] mb-6">
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  alt="Handcrafted barfi pieces adorned with crushed pistachios and gold leaf on a warm cream marble surface."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzPBE29nF77kPlBah31Ka3VCb6PXDqVH4NriB4lAE99VjupdkMNczlriC-c7_v-QaJb0njWiF9odmYrcocC15l9TOOAxpeg1386tu8ucoA5OI2fkwjimEXMA7GsgB8H8-KrIKifxUPP4-grA0Yh_TNu4at_xvianr1Ro--XARHO91lJk5VKe3-FM3bX9gHDcWk81v3WW6CdQC_QsMGodfTBjGqLeXXUxt6_NdR_UXtsYLUSXRKg5g9"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-deep-brown/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                ></div>
+                <span
+                  class="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 font-label-uppercase text-label-uppercase text-surface flex items-center gap-2"
+                >
+                  Explore
+                  <span class="material-symbols-outlined text-[16px]"
+                    >arrow_forward</span
+                  >
+                </span>
+              </div>
+              <div class="text-center">
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-2 group-hover:text-luxury-gold transition-colors"
+                >
+                  Mithai
+                </h3>
+                <p
+                  class="font-label-uppercase text-label-uppercase text-luxury-gold"
+                >
+                  Legacy of Sweetness
+                </p>
+              </div>
+            </a>
+            <!-- Bakery Card -->
+            <a
+              href="Bakery-Collection.html"
+              class="group cursor-pointer block reveal"
+            >
+              <div class="relative overflow-hidden aspect-[4/5] mb-6">
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  alt="Artisanal baked goods including pistachio croissants and saffron cookies on a rustic wooden board in soft morning light."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWRHTRkd54cSM1RevYpUTpxmWLuR0t2h-xqkFHQMjvPy9-R2TJceH-GaTqF0FPnNDsv5BJfjKPdUpfFk1A8y-SR3cxeeQuponvXtNpVgFuCWB7ik7-0J0bzA23-U5uvOk0YIblE_JcAPZz32B5HSks4GQbRerbF8J5wFLybkYTaYUyDuU8ukuKETENcaVXyg_diYjwTMx12xpPtRrqlxMnLqCEWuZg3riFxeN0WXfH688bM8GC2ZjV"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-deep-brown/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                ></div>
+                <span
+                  class="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 font-label-uppercase text-label-uppercase text-surface flex items-center gap-2"
+                >
+                  Explore
+                  <span class="material-symbols-outlined text-[16px]"
+                    >arrow_forward</span
+                  >
+                </span>
+              </div>
+              <div class="text-center">
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-2 group-hover:text-luxury-gold transition-colors"
+                >
+                  Bakery
+                </h3>
+                <p
+                  class="font-label-uppercase text-label-uppercase text-luxury-gold"
+                >
+                  Oven-Fresh Heritage
+                </p>
+              </div>
+            </a>
+            <!-- Savouries Card -->
+            <a
+              href="Savouries-Collection.html"
+              class="group cursor-pointer block reveal"
+            >
+              <div class="relative overflow-hidden aspect-[4/5] mb-6">
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  alt="Premium savoury snacks such as spicy nimko and crispy samosas presented in brass bowls with dramatic, moody lighting."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyWrhRHD8AKv5qQwBd39TAttlV_Jmk7ab7nLcVG3sH1Rzn1PjJ26uVQd06ttta24HGYGrR0gCQbxVV0EkJRIOH0GXfkoTkfBa-MFxRMwVTF2TaKYchfpGAXhVOEEZaLsggHD1mjIgydae0mW2CUg-HlmGw5ayRbicx58-snDGw9jejIJMpX7Yn15ZBAV56qIc9VhA9vqi_DdDDVQzkZZdEfuO-vjK1Eb4XnfnwfTX0FMvKscFqBnG1"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-deep-brown/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                ></div>
+                <span
+                  class="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 font-label-uppercase text-label-uppercase text-surface flex items-center gap-2"
+                >
+                  Explore
+                  <span class="material-symbols-outlined text-[16px]"
+                    >arrow_forward</span
+                  >
+                </span>
+              </div>
+              <div class="text-center">
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-2 group-hover:text-luxury-gold transition-colors"
+                >
+                  Savouries
+                </h3>
+                <p
+                  class="font-label-uppercase text-label-uppercase text-luxury-gold"
+                >
+                  The Spice of Tradition
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Heritage / Our Story ================= -->
+      <section
+        class="bg-primary-container/40 border-y border-luxury-gold/20 py-20 md:py-24 mb-section-gap"
+        aria-labelledby="story-heading"
+      >
+        <div
+          class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+        >
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-gutter md:gap-16 items-center"
+          >
+            <div class="relative reveal order-2 md:order-1">
+              <div class="overflow-hidden aspect-[4/3] group">
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  alt="Glistening deep-red gulab jamuns in a syrup-filled ceramic bowl, styled in a warm brown and gold palette."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8_Nok-UPRD5PkWWrRulbkuOeM3wWkXNh6lp7iRnT9BdOiIZjqR8GFSQTJdrOYiKaR7jU_ASBHgQaEOGwpTnxh945HkOnjhi5ZADawZ4gVijuM9Uo_DO28-3vkNTougWnfTzahivbBB6duemTN0cbtOqH-OcvCi3uRAoUfIxxHeESsOA-uLXvo-LzBTavwwfbglc7YK__Xvb0Kgz4xXkNXlN0_jNjSsjn4elsm4VEtlOe_arms74BC"
+                />
+              </div>
+              <!-- Decorative gold frame accent -->
+              <div
+                class="hidden md:block absolute -bottom-5 -right-5 w-2/3 h-2/3 border border-luxury-gold/50 -z-0 pointer-events-none"
+              ></div>
+            </div>
+
+            <div class="reveal order-1 md:order-2">
+              <p
+                class="font-label-uppercase text-label-uppercase text-luxury-gold mb-4 flex items-center gap-3"
+              >
+                <span class="w-8 h-px bg-luxury-gold inline-block"></span>
+                Our Heritage
+              </p>
+              <h2
+                id="story-heading"
+                class="font-headline-md text-headline-md text-deep-brown mb-6"
+              >
+                Four Decades of Sweetness, One Uncompromising Standard
+              </h2>
+              <p class="font-body-lg text-on-surface-variant mb-5">
+                Since 1985, Wadiy e Sheeren has been crafting confections that
+                honour tradition while embracing a refined, modern sensibility.
+                What began as a single family kitchen is today a name trusted
+                for celebrations across the country.
+              </p>
+              <p class="font-body-md text-on-surface-variant mb-8">
+                Every barfi, every ladoo, every loaf is made the way it always
+                has been — slowly, by hand, with the finest ingredients and an
+                unwavering respect for the craft.
+              </p>
+
+              <div
+                class="grid grid-cols-3 gap-4 border-t border-luxury-gold/20 pt-8"
+              >
+                <div>
+                  <p class="font-display-lg text-headline-md text-deep-brown">
+                    40+
+                  </p>
+                  <p
+                    class="font-label-uppercase text-label-uppercase text-on-surface-variant mt-1"
+                  >
+                    Years of Craft
+                  </p>
+                </div>
+                <div>
+                  <p class="font-display-lg text-headline-md text-deep-brown">
+                    120+
+                  </p>
+                  <p
+                    class="font-label-uppercase text-label-uppercase text-on-surface-variant mt-1"
+                  >
+                    Signature Recipes
+                  </p>
+                </div>
+                <div>
+                  <p class="font-display-lg text-headline-md text-deep-brown">
+                    50k+
+                  </p>
+                  <p
+                    class="font-label-uppercase text-label-uppercase text-on-surface-variant mt-1"
+                  >
+                    Happy Patrons
+                  </p>
+                </div>
+              </div>
+
+              <button
+                class="mt-10 px-10 py-4 border border-deep-brown text-deep-brown font-label-uppercase text-label-uppercase tracking-widest hover:bg-deep-brown hover:text-surface transition-colors"
+              >
+                Read Our Story
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Featured Categories (horizontal rail) ================= -->
+      <section
+        class="bg-surface-container-low py-20 md:py-24 mb-section-gap border-y border-luxury-gold/20 overflow-hidden"
+        aria-labelledby="featured-heading"
+      >
+        <div
+          class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+        >
+          <div class="flex items-end justify-between mb-10 gap-4 reveal">
+            <div>
+              <p
+                class="font-label-uppercase text-label-uppercase text-luxury-gold mb-2"
+              >
+                Artisanal Offerings
+              </p>
+              <h2
+                id="featured-heading"
+                class="font-headline-md text-headline-md text-deep-brown"
+              >
+                Featured Selection
+              </h2>
+            </div>
+            <div class="flex space-x-3 shrink-0">
+              <button
+                id="rail-prev"
+                type="button"
+                class="p-3 border border-luxury-gold/40 hover:border-luxury-gold hover:bg-luxury-gold/10 bg-surface text-deep-brown transition-colors"
+                aria-label="Scroll featured selection left"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-left"
+                  aria-hidden="true"
+                >
+                  <path d="m12 19-7-7 7-7"></path>
+                  <path d="M19 12H5"></path>
+                </svg>
+              </button>
+              <button
+                id="rail-next"
+                type="button"
+                class="p-3 border border-luxury-gold/40 hover:border-luxury-gold hover:bg-luxury-gold/10 bg-surface text-deep-brown transition-colors"
+                aria-label="Scroll featured selection right"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-right"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div
+            id="curated-scroll"
+            class="flex gap-6 overflow-x-auto pb-6 no-scrollbar snap-x-rail scroll-smooth"
+          >
+            <a
+              href="Custom-Order-Page.html"
+              class="flex-none w-52 sm:w-60 text-center group cursor-pointer"
+            >
+              <div
+                class="w-full aspect-square border border-luxury-gold/30 p-8 flex flex-col items-center justify-center bg-surface transition-colors group-hover:bg-primary-container group-hover:border-deep-brown"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-cake w-10 h-10 text-luxury-gold group-hover:scale-110 transition-transform mb-3"
+                  aria-hidden="true"
+                >
+                  <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"></path>
+                  <path
+                    d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"
+                  ></path>
+                  <path d="M2 21h20"></path>
+                  <path d="M7 8v3"></path>
+                  <path d="M12 8v3"></path>
+                  <path d="M17 8v3"></path>
+                  <path d="M7 4h.01"></path>
+                  <path d="M12 4h.01"></path>
+                  <path d="M17 4h.01"></path>
+                </svg>
+                <span
+                  class="font-label-uppercase text-label-uppercase text-on-surface-variant"
+                  >Custom</span
+                >
+              </div>
+              <p
+                class="font-headline-sm text-headline-sm mt-4 text-deep-brown group-hover:text-luxury-gold transition-colors"
+              >
+                Celebration Cakes
+              </p>
+            </a>
+            <a
+              href="Mithai-Collection.html"
+              class="flex-none w-52 sm:w-60 text-center group cursor-pointer"
+            >
+              <div
+                class="w-full aspect-square border border-luxury-gold/30 p-8 flex flex-col items-center justify-center bg-surface transition-colors group-hover:bg-primary-container group-hover:border-deep-brown"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-gift w-10 h-10 text-luxury-gold group-hover:scale-110 transition-transform mb-3"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="8" width="18" height="4" rx="1"></rect>
+                  <path d="M12 8v13"></path>
+                  <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+                  <path
+                    d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"
+                  ></path>
+                </svg>
+                <span
+                  class="font-label-uppercase text-label-uppercase text-on-surface-variant"
+                  >Seasonal</span
+                >
+              </div>
+              <p
+                class="font-headline-sm text-headline-sm mt-4 text-deep-brown group-hover:text-luxury-gold transition-colors"
+              >
+                Seasonal Specials
+              </p>
+            </a>
+            <a
+              href="Custom-Order-Page.html"
+              class="flex-none w-52 sm:w-60 text-center group cursor-pointer"
+            >
+              <div
+                class="w-full aspect-square border border-luxury-gold/30 p-8 flex flex-col items-center justify-center bg-surface transition-colors group-hover:bg-primary-container group-hover:border-deep-brown"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-package w-10 h-10 text-luxury-gold group-hover:scale-110 transition-transform mb-3"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"
+                  ></path>
+                  <path d="M12 22V12"></path>
+                  <polyline points="3.29 7 12 12 20.71 7"></polyline>
+                  <path d="m7.5 4.27 9 5.15"></path>
+                </svg>
+                <span
+                  class="font-label-uppercase text-label-uppercase text-on-surface-variant"
+                  >Gift Box</span
+                >
+              </div>
+              <p
+                class="font-headline-sm text-headline-sm mt-4 text-deep-brown group-hover:text-luxury-gold transition-colors"
+              >
+                Gift Hampers
+              </p>
+            </a>
+            <a
+              href="Bakery-Collection.html"
+              class="flex-none w-52 sm:w-60 text-center group cursor-pointer"
+            >
+              <div
+                class="w-full aspect-square border border-luxury-gold/30 p-8 flex flex-col items-center justify-center bg-surface transition-colors group-hover:bg-primary-container group-hover:border-deep-brown"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-coffee w-10 h-10 text-luxury-gold group-hover:scale-110 transition-transform mb-3"
+                  aria-hidden="true"
+                >
+                  <path d="M10 2v2"></path>
+                  <path d="M14 2v2"></path>
+                  <path
+                    d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"
+                  ></path>
+                  <path d="M6 2v2"></path>
+                </svg>
+                <span
+                  class="font-label-uppercase text-label-uppercase text-on-surface-variant"
+                  >Bakery</span
+                >
+              </div>
+              <p
+                class="font-headline-sm text-headline-sm mt-4 text-deep-brown group-hover:text-luxury-gold transition-colors"
+              >
+                Tea Accompaniments
+              </p>
+            </a>
+            <a
+              href="Savouries-Collection.html"
+              class="flex-none w-52 sm:w-60 text-center group cursor-pointer"
+            >
+              <div
+                class="w-full aspect-square border border-luxury-gold/30 p-8 flex flex-col items-center justify-center bg-surface transition-colors group-hover:bg-primary-container group-hover:border-deep-brown"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-utensils-crossed w-10 h-10 text-luxury-gold group-hover:scale-110 transition-transform mb-3"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"
+                  ></path>
+                  <path
+                    d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"
+                  ></path>
+                  <path d="m2.1 21.8 6.4-6.3"></path>
+                  <path d="m19 5-7 7"></path>
+                </svg>
+                <span
+                  class="font-label-uppercase text-label-uppercase text-on-surface-variant"
+                  >Savouries</span
+                >
+              </div>
+              <p
+                class="font-headline-sm text-headline-sm mt-4 text-deep-brown group-hover:text-luxury-gold transition-colors"
+              >
+                Signature Snacks
+              </p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Trending Products ================= -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop mb-section-gap"
+        aria-labelledby="trending-heading"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div class="text-center mb-16 reveal">
+            <p
+              class="font-label-uppercase text-label-uppercase text-luxury-gold mb-2"
+            >
+              Confectionery Masterpieces
+            </p>
+            <h2
+              id="trending-heading"
+              class="font-headline-md text-headline-md text-deep-brown"
+            >
+              Trending This Season
+            </h2>
+            <div class="w-24 h-px bg-luxury-gold mx-auto mt-6"></div>
+          </div>
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-gutter"
+          >
+            <!-- Product 1 -->
+            <div class="card-frame p-4 flex flex-col group reveal">
+              <div
+                class="relative aspect-square overflow-hidden bg-surface-container"
+              >
+                <span
+                  class="absolute top-3 left-3 z-10 bg-luxury-gold text-deep-brown font-label-uppercase text-label-uppercase px-3 py-1.5"
+                  >New</span
+                >
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  alt="Luxury pista rolls of thin almond paste wrapped around rich pistachio filling on a minimalist beige background."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzCOfuhJ9B7RFLpOdTnr4Bwk5gu3vYbu3Wk-fykhevjiuwxSqbBHpPiZJRJaf8JDZOvxc7rq1L8ru1jYGrJF3KO2mW04yCEPVYJIMPin-tRgPa9Vmqs0QQLBGOHGrCxNdYu046FUHUaNnMSBbU3CDD8Mz3xut18CbZxzGqb_rPxBDtCBCWJv2lFEhGeSbjfkqO2AeNLCDA1-42FsDo8lBT-2qKck6XsaacjWmPU7O_UcSIZFoCqbLM"
+                />
+              </div>
+              <div class="text-center flex-grow pt-6">
+                <div
+                  class="flex justify-center text-luxury-gold mb-2"
+                  aria-hidden="true"
+                >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-1"
+                >
+                  Royal Pista Roll
+                </h3>
+                <p
+                  class="font-body-md text-on-surface-variant mb-4 italic text-sm"
+                >
+                  Fine almond paste with premium pistachio filling
+                </p>
+                <span class="font-headline-sm text-headline-sm text-deep-brown"
+                  >Rs. 1,450 / 500g</span
+                >
+              </div>
+              <button
+                class="mt-6 w-full py-4 border border-deep-brown font-label-uppercase text-label-uppercase hover:bg-deep-brown hover:text-white transition-all"
+              >
+                Select Options
+              </button>
+            </div>
+            <!-- Product 2 -->
+            <div class="card-frame p-4 flex flex-col group reveal">
+              <div
+                class="relative aspect-square overflow-hidden bg-surface-container"
+              >
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  alt="An elegant gold-foil box of assorted signature ladoos rolled in coconut and crushed nuts."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDui2WR5DOsZpJwujZdQbSbIiRFIK9NetQlENLZsBeREyROPj0Nmt8NBB5Q8Z5zcbNSSGk_IaG9KtUDbk2xG16w5oYletTrM79YK7fnSKnbA_AW3zK3LKZyLQNwNR0Hcaj48sSQgV9Zc1DhQYtYNNZ2zZRwJ2Nxl849ZuKJ01OyRkfLPLM70aZq1AZFcaLZ8LZKG8qiZcflKEodiIOsWKImmIHQw3lNEJHjJg05IXAYVB7CnFH8z9ss"
+                />
+              </div>
+              <div class="text-center flex-grow pt-6">
+                <div
+                  class="flex justify-center text-luxury-gold mb-2"
+                  aria-hidden="true"
+                >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-1"
+                >
+                  Signature Ladoo Box
+                </h3>
+                <p
+                  class="font-body-md text-on-surface-variant mb-4 italic text-sm"
+                >
+                  A curated selection of our finest traditional ladoos
+                </p>
+                <span class="font-headline-sm text-headline-sm text-deep-brown"
+                  >Rs. 2,100 / Box</span
+                >
+              </div>
+              <button
+                class="mt-6 w-full py-4 border border-deep-brown font-label-uppercase text-label-uppercase hover:bg-deep-brown hover:text-white transition-all"
+              >
+                Select Options
+              </button>
+            </div>
+            <!-- Product 3 -->
+            <div
+              class="card-frame p-4 flex flex-col group reveal sm:col-span-2 md:col-span-1 sm:max-w-md sm:mx-auto md:max-w-none w-full"
+            >
+              <div
+                class="relative aspect-square overflow-hidden bg-surface-container"
+              >
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  alt="Slices of rich saffron milk cake soaked in saffron-infused milk, served on an antique silver plate."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6y4RMvBWRqx_ra9De3O8fuoBNojGZ5k1s0EbegjsIb0aAtjTM1DxmfGrbbfA6Ri3dSoReXHyWXbVYEpW-I0Z52-wJzWhEU6rtSL9Sz5QFF1GcJTHnRbUH0fBs2dK2pkgfGBbTeO8Zbr94nUJgY8IJXrqLSLeZfFcs-92glPpBn47EhZ7G7OuE0sgCwS3FX84tmA6c70cSMoAflVMvpR_MXhM0KFoSKup8cj1b-_Sc9NKqs9iG7OA"
+                />
+              </div>
+              <div class="text-center flex-grow pt-6">
+                <div
+                  class="flex justify-center text-luxury-gold mb-2"
+                  aria-hidden="true"
+                >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-1"
+                >
+                  Saffron Milk Cake
+                </h3>
+                <p
+                  class="font-body-md text-on-surface-variant mb-4 italic text-sm"
+                >
+                  Rich sponge soaked in Kashmiri saffron milk
+                </p>
+                <span class="font-headline-sm text-headline-sm text-deep-brown"
+                  >Rs. 850 / Slice</span
+                >
+              </div>
+              <button
+                class="mt-6 w-full py-4 border border-deep-brown font-label-uppercase text-label-uppercase hover:bg-deep-brown hover:text-white transition-all"
+              >
+                Select Options
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Best Sellers ================= -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop mb-section-gap"
+        aria-labelledby="bestsellers-heading"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div class="text-center mb-16 reveal">
+            <p
+              class="font-label-uppercase text-label-uppercase text-luxury-gold mb-2"
+            >
+              Our Signature Favorites
+            </p>
+            <h2
+              id="bestsellers-heading"
+              class="font-headline-md text-headline-md text-deep-brown"
+            >
+              The Best Sellers
+            </h2>
+            <div class="w-24 h-px bg-luxury-gold mx-auto mt-6"></div>
+          </div>
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-gutter"
+          >
+            <!-- Product 4 -->
+            <div class="card-frame p-4 flex flex-col group reveal">
+              <div
+                class="relative aspect-square overflow-hidden bg-surface-container"
+              >
+                <span
+                  class="absolute top-3 left-3 z-10 bg-deep-brown text-surface font-label-uppercase text-label-uppercase px-3 py-1.5"
+                  >#1 Best Seller</span
+                >
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  alt="A pyramid of golden-brown bakarkhani biscuits with layered, flaky texture in bright, airy light."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSFg1s-D7BsBGgZruJwuKmyX9wUhKhgj5IUKQFmw-rv2oQaR3ZxPVuWfxb7JcsdDXbJCvnQik92QjMUmTD5GZKmbiiSWb4s0Htv_oEwAQoF4IuAWxJNZ7pNTm4QZlZ-0S-etSt1aAyHg7rN0XylSiHbZFJmST8EoGJPxQ5Wt-n8hTudQY0LxQixjj_PqVWMEN4RDe0MXgmCNEhZMlztWnG8TD0gegaKhKRh0QmPNWFQLmyiHVIXlVH"
+                />
+              </div>
+              <div class="text-center flex-grow pt-6">
+                <div
+                  class="flex justify-center text-luxury-gold mb-2"
+                  aria-hidden="true"
+                >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-1"
+                >
+                  Artisan Bakarkhani
+                </h3>
+                <p
+                  class="font-body-md text-on-surface-variant mb-4 italic text-sm"
+                >
+                  Authentic layered flakes, baked to perfection
+                </p>
+                <span class="font-headline-sm text-headline-sm text-deep-brown"
+                  >Rs. 450 / Pack</span
+                >
+              </div>
+              <button
+                class="mt-6 w-full py-4 border border-deep-brown font-label-uppercase text-label-uppercase hover:bg-deep-brown hover:text-white transition-all"
+              >
+                Select Options
+              </button>
+            </div>
+            <!-- Product 5 -->
+            <div class="card-frame p-4 flex flex-col group reveal">
+              <div
+                class="relative aspect-square overflow-hidden bg-surface-container"
+              >
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  alt="Glistening deep-red gulab jamuns in syrup, one cut open to reveal a soft spongy interior."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8_Nok-UPRD5PkWWrRulbkuOeM3wWkXNh6lp7iRnT9BdOiIZjqR8GFSQTJdrOYiKaR7jU_ASBHgQaEOGwpTnxh945HkOnjhi5ZADawZ4gVijuM9Uo_DO28-3vkNTougWnfTzahivbBB6duemTN0cbtOqH-OcvCi3uRAoUfIxxHeESsOA-uLXvo-LzBTavwwfbglc7YK__Xvb0Kgz4xXkNXlN0_jNjSsjn4elsm4VEtlOe_arms74BC"
+                />
+              </div>
+              <div class="text-center flex-grow pt-6">
+                <div
+                  class="flex justify-center text-luxury-gold mb-2"
+                  aria-hidden="true"
+                >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star_half</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-1"
+                >
+                  Gulab Jamun Supreme
+                </h3>
+                <p
+                  class="font-body-md text-on-surface-variant mb-4 italic text-sm"
+                >
+                  Soft milk-solid dumplings in rose-scented syrup
+                </p>
+                <span class="font-headline-sm text-headline-sm text-deep-brown"
+                  >Rs. 1,200 / Kg</span
+                >
+              </div>
+              <button
+                class="mt-6 w-full py-4 border border-deep-brown font-label-uppercase text-label-uppercase hover:bg-deep-brown hover:text-white transition-all"
+              >
+                Select Options
+              </button>
+            </div>
+            <!-- Product 6 -->
+            <div
+              class="card-frame p-4 flex flex-col group reveal sm:col-span-2 md:col-span-1 sm:max-w-md sm:mx-auto md:max-w-none w-full"
+            >
+              <div
+                class="relative aspect-square overflow-hidden bg-surface-container"
+              >
+                <img
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  alt="Freshly baked fruit cake slices with a dense crumb of glazed cherries and nuts, dusted with icing sugar."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjulxv6TJBBkMQ8zQXeE-v10VHofghfrf0M_XSV1clJbvTbyb34hO-Syu0qaLNOsIe35tr7oZuJLuyRuCUU2nW7H5zpDQusckM__ApTRj_wReSMOUMjTUBXjyyGVjxnWpK6gGMQd0yNgMnqIWIUx69Pn3Pq9UCPYXybi2GA-_8VJ0q_TQEHOov_sn0qLIKAS35azSMOhbB3SxP6384A8IUMs6W2zqu9kA0RWBwuamSS0MchlBpE5tA"
+                />
+              </div>
+              <div class="text-center flex-grow pt-6">
+                <div
+                  class="flex justify-center text-luxury-gold mb-2"
+                  aria-hidden="true"
+                >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                  <span class="material-symbols-outlined fill text-[16px]"
+                    >star</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-deep-brown mb-1"
+                >
+                  Old-School Fruit Cake
+                </h3>
+                <p
+                  class="font-body-md text-on-surface-variant mb-4 italic text-sm"
+                >
+                  Classic English tea cake with premium dried fruits
+                </p>
+                <span class="font-headline-sm text-headline-sm text-deep-brown"
+                  >Rs. 950 / Loaf</span
+                >
+              </div>
+              <button
+                class="mt-6 w-full py-4 border border-deep-brown font-label-uppercase text-label-uppercase hover:bg-deep-brown hover:text-white transition-all"
+              >
+                Select Options
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Custom Orders / Occasions CTA ================= -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop mb-section-gap"
+        aria-labelledby="custom-heading"
+      >
+        <div
+          class="max-w-container-max mx-auto relative overflow-hidden border border-luxury-gold/30 reveal"
+        >
+          <img
+            class="absolute inset-0 w-full h-full object-cover"
+            alt="An elegant gold-foil gift box of assorted premium sweets, styled for gifting."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDui2WR5DOsZpJwujZdQbSbIiRFIK9NetQlENLZsBeREyROPj0Nmt8NBB5Q8Z5zcbNSSGk_IaG9KtUDbk2xG16w5oYletTrM79YK7fnSKnbA_AW3zK3LKZyLQNwNR0Hcaj48sSQgV9Zc1DhQYtYNNZ2zZRwJ2Nxl849ZuKJ01OyRkfLPLM70aZq1AZFcaLZ8LZKG8qiZcflKEodiIOsWKImmIHQw3lNEJHjJg05IXAYVB7CnFH8z9ss"
+          />
+          <div class="absolute inset-0 bg-deep-brown/80"></div>
+          <div class="relative px-6 py-16 md:px-16 md:py-24 max-w-2xl">
+            <p
+              class="font-label-uppercase text-label-uppercase text-luxury-gold mb-4 flex items-center gap-3"
+            >
+              <span class="w-8 h-px bg-luxury-gold inline-block"></span>
+              Weddings · Corporate · Celebrations
+            </p>
+            <h2
+              id="custom-heading"
+              class="font-headline-md text-headline-md text-surface mb-6"
+            >
+              Bespoke Hampers for Every Occasion
+            </h2>
+            <p class="font-body-lg text-surface/85 mb-8">
+              From grand wedding trousseaus to thoughtful corporate gifting, our
+              team crafts custom hampers tailored to your moment — beautifully
+              presented and delivered with care.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button
+                id="custom-cta-start"
+                class="px-10 py-4 bg-luxury-gold text-deep-brown font-label-uppercase text-label-uppercase tracking-widest hover:bg-surface transition-colors"
+              >
+                Start a Custom Order
+              </button>
+              <button
+                id="custom-cta-corporate"
+                class="px-10 py-4 border border-surface/60 text-surface font-label-uppercase text-label-uppercase tracking-widest hover:bg-surface/10 transition-colors"
+              >
+                Corporate Gifting
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Testimonials ================= -->
+      <section
+        class="bg-primary-container/30 py-24 mb-section-gap"
+        aria-labelledby="testimonials-heading"
+      >
+        <div
+          class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+        >
+          <div class="text-center mb-16 reveal">
+            <p
+              class="font-label-uppercase text-label-uppercase text-luxury-gold mb-2"
+            >
+              Voices of Indulgence
+            </p>
+            <h2
+              id="testimonials-heading"
+              class="font-headline-md text-headline-md text-deep-brown"
+            >
+              Patron Experiences
+            </h2>
+            <div class="w-24 h-px bg-luxury-gold mx-auto mt-6"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <figure
+              class="bg-surface p-10 lg:p-12 border border-luxury-gold/10 text-center flex flex-col items-center reveal"
+            >
+              <span
+                class="font-display-lg text-5xl text-luxury-gold/40 leading-none mb-4"
+                aria-hidden="true"
+                >&ldquo;</span
+              >
+              <div class="flex text-luxury-gold mb-6" aria-hidden="true">
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+              </div>
+              <blockquote class="font-body-lg text-on-surface italic mb-8">
+                The Pista Rolls were like nothing I've ever tasted before. Truly
+                the epitome of artisanal craftsmanship. The packaging was just
+                as exquisite as the sweets.
+              </blockquote>
+              <figcaption
+                class="font-label-uppercase text-label-uppercase text-deep-brown"
+              >
+                — Zoya Rahim
+              </figcaption>
+            </figure>
+            <figure
+              class="bg-surface p-10 lg:p-12 border border-luxury-gold/10 text-center flex flex-col items-center reveal"
+            >
+              <span
+                class="font-display-lg text-5xl text-luxury-gold/40 leading-none mb-4"
+                aria-hidden="true"
+                >&ldquo;</span
+              >
+              <div class="flex text-luxury-gold mb-6" aria-hidden="true">
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+              </div>
+              <blockquote class="font-body-lg text-on-surface italic mb-8">
+                Wadiy e Sheeren has become our family's go-to for every
+                celebration. Their milk cake takes me back to my childhood but
+                with a sophisticated, modern touch.
+              </blockquote>
+              <figcaption
+                class="font-label-uppercase text-label-uppercase text-deep-brown"
+              >
+                — Ahmed Khan
+              </figcaption>
+            </figure>
+            <figure
+              class="bg-surface p-10 lg:p-12 border border-luxury-gold/10 text-center flex flex-col items-center reveal"
+            >
+              <span
+                class="font-display-lg text-5xl text-luxury-gold/40 leading-none mb-4"
+                aria-hidden="true"
+                >&ldquo;</span
+              >
+              <div class="flex text-luxury-gold mb-6" aria-hidden="true">
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+                <span class="material-symbols-outlined fill">star</span>
+              </div>
+              <blockquote class="font-body-lg text-on-surface italic mb-8">
+                Exquisite quality and impeccable service. The custom order
+                process for our wedding was seamless, and the guests couldn't
+                stop praising the hampers.
+              </blockquote>
+              <figcaption
+                class="font-label-uppercase text-label-uppercase text-deep-brown"
+              >
+                — Mariam T.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--
+      =====================================================================
+      Footer — PRESERVED 100% (visual appearance & layout unchanged).
+      =====================================================================
+    -->
+    <footer class="bg-deep-brown dark:bg-tertiary-container full-width">
+      <div
+        class="grid grid-cols-12 gap-gutter w-full max-w-container-max mx-auto py-section-gap px-margin-mobile md:px-margin-desktop"
+      >
+        <div class="col-span-12 md:col-span-4 flex flex-col space-y-6">
+          <span class="font-display-lg text-headline-md text-primary-fixed"
+            >Wadiy e Sheeren</span
+          >
+          <p class="font-body-md text-body-md text-on-primary/80 max-w-sm">
+            Purveyors of fine traditional confectionery since 1985. Crafting
+            moments of sweetness with unparalleled heritage and quality.
+          </p>
+        </div>
+        <div class="col-span-6 md:col-span-2 flex flex-col space-y-4">
+          <span
+            class="font-label-md text-label-md text-on-primary uppercase tracking-widest"
+            >Discover</span
+          >
+          <a
+            class="font-body-md text-body-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+            href="Mithai-Collection.html"
+            >Mithai</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+            href="Bakery-Collection.html"
+            >Bakery</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+            href="Savouries-Collection.html"
+            >Savouries</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+            href="Mithai-Collection.html"
+            >Gift Boxes</a
+          >
+        </div>
+        <div class="col-span-6 md:col-span-2 flex flex-col space-y-4">
+          <span
+            class="font-label-md text-label-md text-on-primary uppercase tracking-widest"
+            >Experience</span
+          >
+          <a
+            class="font-body-md text-body-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+            href="About.html"
+            >Our Story</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+            href="Custom-Order-Page.html"
+            >Custom Orders</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+            href="Custom-Order-Page.html"
+            >Corporate Gifting</a
+          >
+          <a
+            class="font-body-md text-body-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+            href="Contact.html"
+            >Contact Us</a
+          >
+        </div>
+        <div
+          class="col-span-12 md:col-span-4 flex flex-col space-y-6 mt-8 md:mt-0"
+        >
+          <span
+            class="font-label-md text-label-md text-on-primary uppercase tracking-widest"
+            >Newsletter</span
+          >
+          <p class="font-body-md text-body-md text-on-primary/80">
+            Subscribe to receive updates on seasonal collections and exclusive
+            offers.
+          </p>
+          <form class="flex border-b border-on-primary/30 pb-2">
+            <input
+              class="bg-transparent border-none focus:ring-0 text-on-primary placeholder-on-primary/50 w-full font-body-md text-body-md"
+              placeholder="Your email address"
+              required=""
+              type="email"
+            />
+            <button
+              class="font-label-md text-label-md text-on-primary hover:text-primary-fixed transition-colors uppercase tracking-widest ml-4"
+              type="submit"
+            >
+              Subscribe
+            </button>
+          </form>
+        </div>
+        <div
+          class="col-span-12 border-t border-on-primary/10 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0"
+        >
+          <span class="font-body-md text-body-md text-on-primary/80"
+            >© 2024 Wadiy e Sheeren. All rights reserved.</span
+          >
+          <div class="flex space-x-6">
+            <a
+              class="font-label-md text-label-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+              href="#"
+              >Privacy Policy</a
+            >
+            <a
+              class="font-label-md text-label-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+              href="#"
+              >Terms of Service</a
+            >
+            <a
+              class="font-label-md text-label-md text-on-primary/80 hover:text-primary-fixed transition-colors underline-offset-4 hover:underline transition-opacity duration-200"
+              href="#"
+              >Cookie Policy</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!--
+      =====================================================================
+      Cart Drawer — NEW. Reuses the mobile-menu construction (cream surface,
+      gold hairline, deep-brown backdrop, translate-x transition) so it feels
+      native to the existing site. Fully responsive & accessible.
+      =====================================================================
+    -->
+    <div
+      id="cart-drawer-root"
+      class="fixed inset-0 z-[70] hidden"
+      aria-hidden="true"
+    >
+      <div
+        id="cart-backdrop"
+        class="absolute inset-0 bg-deep-brown/50 backdrop-blur-sm opacity-0 transition-opacity duration-300"
+      ></div>
+      <aside
+        id="cart-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cart-title"
+        class="absolute top-0 right-0 h-full w-full max-w-md bg-surface border-l border-luxury-gold/30 flex flex-col translate-x-full transition-transform duration-300 ease-out shadow-2xl"
+      >
+        <!-- Header -->
+        <div
+          class="flex items-center justify-between px-6 py-5 border-b border-outline-variant/40 shrink-0"
+        >
+          <div class="flex items-baseline gap-3">
+            <h2
+              id="cart-title"
+              class="font-display-lg text-headline-sm text-deep-brown"
+            >
+              Your Selection
+            </h2>
+            <span
+              id="cart-count-label"
+              class="font-label-md text-[11px] uppercase tracking-[0.15em] text-luxury-gold"
+              >0 items</span
+            >
+          </div>
+          <button
+            id="cart-close"
+            type="button"
+            class="text-primary hover:text-luxury-gold transition-colors p-1 focus-visible:outline-hidden cursor-pointer"
+            aria-label="Close bag"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Body -->
+        <div class="flex-1 overflow-y-auto min-h-0">
+          <ul id="cart-items" class="divide-y divide-outline-variant/30"></ul>
+          <div
+            id="cart-empty"
+            class="h-full flex flex-col items-center justify-center text-center px-8 py-16"
+          >
+            <span class="text-luxury-gold/70"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="44"
+                height="44"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                stroke-width="1.25"
+              >
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" /></svg
+            ></span>
+            <p class="font-headline-sm text-headline-sm text-deep-brown mt-6">
+              Your selection is empty
+            </p>
+            <p class="font-body-md text-on-surface-variant mt-2 max-w-xs">
+              Add a few of our handcrafted mithai to begin your order.
+            </p>
+            <button
+              id="cart-empty-browse"
+              type="button"
+              class="mt-8 px-8 py-3.5 border border-deep-brown font-label-uppercase text-label-uppercase text-deep-brown hover:bg-deep-brown hover:text-white transition-all cursor-pointer"
+            >
+              Browse the Collection
+            </button>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <div
+          id="cart-footer"
+          class="border-t border-outline-variant/40 px-6 py-5 space-y-4 shrink-0"
+        >
+          <div class="flex items-center justify-between">
+            <span
+              class="font-label-md text-[11px] uppercase tracking-[0.15em] text-on-surface-variant"
+              >Subtotal</span
+            >
+            <span
+              id="cart-subtotal"
+              class="font-headline-sm text-headline-sm text-deep-brown"
+              >Rs. 0</span
+            >
+          </div>
+          <p class="font-body-md text-xs text-on-surface-variant/80">
+            Taxes and delivery are calculated at checkout.
+          </p>
+          <button
+            id="cart-checkout"
+            type="button"
+            class="w-full py-4 bg-deep-brown text-white font-label-uppercase text-label-uppercase tracking-widest hover:bg-primary transition-colors flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span class="text-luxury-gold"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg
+            ></span>
+            Proceed to Checkout
+          </button>
+          <button
+            id="cart-continue"
+            type="button"
+            class="w-full py-1.5 font-nav-item text-nav-item text-on-surface-variant hover:text-primary transition-colors cursor-pointer"
+          >
+            Continue Shopping
+          </button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Cart line-item template -->
+    <template id="cart-item-template">
+      <li class="flex gap-4 p-5">
+        <div class="w-20 h-20 shrink-0 overflow-hidden bg-surface-container">
+          <img data-img class="w-full h-full object-cover" alt="" />
+        </div>
+        <div class="flex-1 min-w-0">
+          <div class="flex justify-between gap-3">
+            <div class="min-w-0">
+              <h3
+                data-name
+                class="font-headline-sm text-base leading-snug text-deep-brown truncate"
+              ></h3>
+              <p
+                data-unit
+                class="font-body-md text-xs text-on-surface-variant mt-0.5"
+              ></p>
+            </div>
+            <button
+              data-remove
+              type="button"
+              class="text-on-surface-variant hover:text-error transition-colors p-1 -mt-1 shrink-0 cursor-pointer"
+              aria-label="Remove item"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M3 6h18" />
+                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+                <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+                <line x1="10" x2="10" y1="11" y2="17" />
+                <line x1="14" x2="14" y1="11" y2="17" />
+              </svg>
+            </button>
+          </div>
+          <div class="flex items-center justify-between mt-3">
+            <div class="flex items-center border border-outline-variant/60">
+              <button
+                data-dec
+                type="button"
+                class="w-8 h-8 flex items-center justify-center text-deep-brown hover:bg-surface-container transition-colors cursor-pointer"
+                aria-label="Decrease quantity"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                </svg>
+              </button>
+              <span
+                data-qty
+                class="w-9 text-center font-body-md text-sm text-deep-brown tabular-nums"
+                >1</span
+              >
+              <button
+                data-inc
+                type="button"
+                class="w-8 h-8 flex items-center justify-center text-deep-brown hover:bg-surface-container transition-colors cursor-pointer"
+                aria-label="Increase quantity"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="M12 5v14" />
+                </svg>
+              </button>
+            </div>
+            <span
+              data-line
+              class="font-headline-sm text-base text-deep-brown tabular-nums"
+            ></span>
+          </div>
+        </div>
+      </li>
+    </template>
+
+    <!-- Toast region -->
+    <div
+      id="toast-region"
+      aria-live="polite"
+      aria-atomic="false"
+      class="fixed z-[80] bottom-4 right-4 left-4 sm:left-auto flex flex-col gap-3 items-stretch sm:items-end pointer-events-none"
+    ></div>
+
+    <!-- Toast template -->
+    <template id="toast-template">
+      <div
+        role="status"
+        class="toast pointer-events-auto w-full sm:w-[22rem] bg-deep-brown text-white shadow-2xl border-l-2 border-luxury-gold flex items-start gap-3 px-4 py-3.5 translate-y-2 opacity-0 transition-all duration-300"
+      >
+        <span data-icon class="shrink-0 text-luxury-gold mt-0.5"></span>
+        <div class="flex-1 min-w-0">
+          <p
+            data-title
+            class="font-label-md text-[11px] uppercase tracking-[0.12em] text-white/95"
+          ></p>
+          <p data-msg class="font-body-md text-sm text-white/70 mt-0.5"></p>
+        </div>
+        <button
+          data-close
+          type="button"
+          class="shrink-0 text-white/50 hover:text-white transition-colors -mt-0.5 cursor-pointer"
+          aria-label="Dismiss notification"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+    </template>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* ---------------------------------------------------------------
+         * 1. Sticky nav padding on scroll (preserves original behaviour)
+         * ------------------------------------------------------------- */
+        var nav = document.getElementById("site-nav");
+        function handleNavScroll() {
+          if (!nav) return;
+          if (window.scrollY > 50) {
+            nav.classList.add("py-3");
+            nav.classList.remove("py-6");
+          } else {
+            nav.classList.add("py-6");
+            nav.classList.remove("py-3");
+          }
+        }
+        window.addEventListener("scroll", handleNavScroll, { passive: true });
+        handleNavScroll();
+
+        /* ---------------------------------------------------------------
+         * 2. Mobile navigation drawer
+         * ------------------------------------------------------------- */
+        var menu = document.getElementById("mobile-menu");
+        var panel = document.getElementById("mobile-menu-panel");
+        var backdrop = document.getElementById("mobile-menu-backdrop");
+        var toggleBtn = document.getElementById("menu-toggle");
+        var closeBtn = document.getElementById("menu-close");
+        var links = document.querySelectorAll(".mobile-link");
+        var lastFocused = null;
+
+        function openMenu() {
+          if (!menu) return;
+          lastFocused = document.activeElement;
+          menu.classList.remove("hidden");
+          document.body.classList.add("menu-open");
+          if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "true");
+          // next frame -> trigger transitions
+          requestAnimationFrame(function () {
+            if (backdrop) backdrop.classList.remove("opacity-0");
+            if (panel) panel.classList.remove("translate-x-full");
+          });
+          if (closeBtn) closeBtn.focus();
+        }
+
+        function closeMenu() {
+          if (!menu) return;
+          if (backdrop) backdrop.classList.add("opacity-0");
+          if (panel) panel.classList.add("translate-x-full");
+          document.body.classList.remove("menu-open");
+          if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "false");
+          var onEnd = function () {
+            menu.classList.add("hidden");
+            panel.removeEventListener("transitionend", onEnd);
+          };
+          if (panel) panel.addEventListener("transitionend", onEnd);
+          if (lastFocused && typeof lastFocused.focus === "function") {
+            lastFocused.focus();
+          }
+        }
+
+        if (toggleBtn) toggleBtn.addEventListener("click", openMenu);
+        if (closeBtn) closeBtn.addEventListener("click", closeMenu);
+        if (backdrop) backdrop.addEventListener("click", closeMenu);
+        links.forEach(function (link) {
+          link.addEventListener("click", closeMenu);
+        });
+
+        // Close on Escape
+        document.addEventListener("keydown", function (e) {
+          if (
+            e.key === "Escape" &&
+            menu &&
+            !menu.classList.contains("hidden")
+          ) {
+            closeMenu();
+          }
+        });
+
+        // Simple focus trap while open
+        if (panel) {
+          panel.addEventListener("keydown", function (e) {
+            if (e.key !== "Tab") return;
+            var focusable = panel.querySelectorAll(
+              'a[href], button:not([disabled]), input, [tabindex]:not([tabindex="-1"])',
+            );
+            if (!focusable.length) return;
+            var first = focusable[0];
+            var last = focusable[focusable.length - 1];
+            if (e.shiftKey && document.activeElement === first) {
+              e.preventDefault();
+              last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+              e.preventDefault();
+              first.focus();
+            }
+          });
+        }
+
+        // Auto-close if resized up to desktop
+        window.addEventListener("resize", function () {
+          if (
+            window.innerWidth >= 768 &&
+            menu &&
+            !menu.classList.contains("hidden")
+          ) {
+            closeMenu();
+          }
+        });
+
+        /* ---------------------------------------------------------------
+         * 3. Featured selection horizontal rail controls
+         * ------------------------------------------------------------- */
+        var rail = document.getElementById("curated-scroll");
+        var prev = document.getElementById("rail-prev");
+        var next = document.getElementById("rail-next");
+        function railStep() {
+          if (!rail) return 300;
+          var first = rail.querySelector("a, div");
+          var cardWidth = first ? first.getBoundingClientRect().width : 240;
+          return cardWidth + 24; // card + gap
+        }
+        if (prev)
+          prev.addEventListener("click", function () {
+            rail.scrollBy({ left: -railStep(), behavior: "smooth" });
+          });
+        if (next)
+          next.addEventListener("click", function () {
+            rail.scrollBy({ left: railStep(), behavior: "smooth" });
+          });
+
+        /* ---------------------------------------------------------------
+         * 4. Scroll-reveal animations
+         * ------------------------------------------------------------- */
+        var revealEls = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window && revealEls.length) {
+          var io = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  io.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -60px 0px" },
+          );
+          revealEls.forEach(function (el) {
+            io.observe(el);
+          });
+        } else {
+          revealEls.forEach(function (el) {
+            el.classList.add("is-visible");
+          });
+        }
+      })();
+    </script>
+
+    <script src="shop.js"></script>
+  </body>
+</html>
